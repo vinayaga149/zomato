@@ -1,0 +1,13 @@
+File,Rows,Columns,Missing Values,Duplicate Rows
+cities (1).csv,25,5,2,0
+customers (2).csv,12180,13,1319,180
+customer_feedback (1).csv,14200,7,1352,0
+delivery_partners.csv,2000,10,34,0
+menu.csv,8997,8,132,0
+orders.csv,20705,15,13748,205
+order_items.csv,42378,6,435,0
+payments (1).csv,20493,6,183,0
+promotions.csv,300,6,0,0
+restaurants.csv,1200,13,34,0
+traffic.csv,18335,6,147,0
+weather.csv,18264,7,360,0
